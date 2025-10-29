@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Inventory Management System</h1>
+
+  <!-- ==== FORM ==== -->
+  <div class="form-container">
+    <input type="text" id="productName" placeholder="Product Name" required>
+    <input type="text" id="productBrand" placeholder="Brand" required>
+    <input type="text" id="productCategory" placeholder="Category" required>
+    <input type="text" id="productSupplier" placeholder="Supplier" required>
+    <input type="text" id="productLocation" placeholder="Location" required>
+    <input type="number" id="productQty" placeholder="Quantity" min="0" required>
+    <input type="number" id="productPrice" placeholder="Price" min="0" step="0.01" required>
+    <button id="addBtn">Add Product</button>
+  </div>
+
+  <!-- ==== SEARCH ==== -->
+  <div class="search-container">
+    <input type="text" id="searchBox" placeholder="Search by name, brand, category, supplier, location...">
+  </div>
+
+  <!-- ==== TABLE ==== -->
+  <table id="inventoryTable">
+    <thead>
+      <tr>
+        <th>Product Name</th>
+        <th>Brand</th>
+        <th>Category</th>
+        <th>Supplier</th>
+        <th>Location</th>
+        <th>Quantity</th>
+        <th>Price</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
